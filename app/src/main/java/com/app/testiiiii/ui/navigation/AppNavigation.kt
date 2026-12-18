@@ -1,4 +1,4 @@
-package {{PACKAGE_NAME}}.ui.navigation
+package com.app.testiiiii.ui.navigation
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -26,12 +26,12 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
-import {{PACKAGE_NAME}}.BuildConfig
-import {{PACKAGE_NAME}}.ui.components.AppTopBar
-import {{PACKAGE_NAME}}.ui.components.OfflineBanner
-import {{PACKAGE_NAME}}.utils.rememberIsOnline
+import com.app.testiiiii.BuildConfig
+import com.app.testiiiii.ui.components.AppTopBar
+import com.app.testiiiii.ui.components.OfflineBanner
+import com.app.testiiiii.utils.rememberIsOnline
 
-private const val NAV_STYLE = "{{NAV_STYLE}}"
+private const val NAV_STYLE = "BOTTOM_BAR"
 
 private sealed class NavTab(
     val route: String,
@@ -61,7 +61,7 @@ fun AppNavigation() {
             topBar = {
                 Column {
                     AppTopBar(
-                        title = if (currentTab == NavTab.Home) "{{APP_NAME}}" else currentTab.label
+                        title = if (currentTab == NavTab.Home) "testiiiii" else currentTab.label
                     )
                     OfflineBanner(isOnline = isOnline)
                 }
@@ -115,7 +115,7 @@ fun AppNavigation() {
         Scaffold(
             topBar = {
                 Column {
-                    AppTopBar(title = "{{APP_NAME}}")
+                    AppTopBar(title = "testiiiii")
                     OfflineBanner(isOnline = isOnline)
                 }
             }
@@ -135,7 +135,7 @@ fun HomeScreen(modifier: Modifier = Modifier) {
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Text(
-            text = "{{APP_NAME}}",
+            text = "testiiiii",
             style = MaterialTheme.typography.headlineMedium,
             color = MaterialTheme.colorScheme.onBackground
         )
